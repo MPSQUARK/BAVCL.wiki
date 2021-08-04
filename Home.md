@@ -1,4 +1,5 @@
 # Welcome to the DataScience wiki!
+This wiki will hopefully cover everything necessary to make full use of this library eventually.
 
 ## Library Objective
 1. This library aims to provide simple to use GPU accelerated classes and methods for .NET users.
