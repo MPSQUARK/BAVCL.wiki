@@ -17,8 +17,11 @@ While you can instantiate an instance of a GPU without specifying parameters, th
 
 Sets a maximum allowed memory usage by the GPU class instance as a fraction of the maximum available memory. This is a safety feature, to ensure there is enough memory left on the GPU to run other process such as rendering webpages or the OS rendering desktop icons or various windows. By default this value is set to 80% meaning any given time the GPU can use upto a maximum of 80% of its available memory. In testing it was found that 85% is also a fairly safe memory cap to use, if you do not expect sudden spikes in memory usage from other applications/processes. 
 
-IMPORTANT: If you allow the memory cap to be too high, it will cause a crash and your computer to restart. 
+WARNING: If you set the memory cap to be too high, it will cause a crash and your computer to restart. 
 
+- preferCPU
+
+This boolean parameter is very self explanatory. It is disabled by default. It forces the GPU class constructor to create a CPU accelerator device instead of GPU. This option can be useful for debugging. 
 
 
 # The Vector Class
