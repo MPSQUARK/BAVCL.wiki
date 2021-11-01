@@ -1,8 +1,19 @@
-# Getting Started - GPU
+# The GPU class
 
 To use almost anything in this library you will need to create an instance of a GPU class. Example below (C#).  
 `` GPU gpu = new GPU(); ``  
 Creating an instance with no input parameters will auto-magically pick what the code deems your 'best' GPU available on your device which is supported by ILGPU. 
+
+The code determines the "Best" GPU in the order;
+1) Cuda devices
+2) OpenCL devices
+3) Integrated GPU
+4) CPU
+Note: Cuda devices are preferred over OpenCL because ILGPU is more optimised for Cuda.
+
+While you can instantiate an instance of a GPU without specifying parameters, the class provides optional parameters for customisation. These include:
+- Memory Cap : Which 
+
 
 # Getting Started - Vectors
 
