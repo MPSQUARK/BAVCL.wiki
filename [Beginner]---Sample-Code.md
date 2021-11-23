@@ -1,13 +1,15 @@
 # Creating a predefined Vector
 
-In this sample code, we will simply construct a vector using hardcoded values. This can be useful for creating a default Vector.
+In this sample code, we will simply construct a vector using hardcoded values. 
+This can be useful for creating a default Vector.
 ```
 using BAVCL;
 
 // Generates an instance of a GPU device on which calculations will be performed 
 GPU gpu = new GPU();
 
-// To construct a vector with default params, pass in the GPU object and the T[] where T, in this case, is of type float
+// To construct a vector with default params, pass in the GPU object and 
+// the T[] where T, in this case, is of type float
 Vector deafultVector = new Vector(gpu, new float[9] { 1f, 1f, 2f, 3f, 5f, 8f, 13f, 21f, 34f });
 
 // To display the vector in the console/terminal you can simply call
