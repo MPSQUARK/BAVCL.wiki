@@ -14,6 +14,7 @@ Vector deafultVector = new Vector(gpu, new float[9] { 1f, 1f, 2f, 3f, 5f, 8f, 13
 vector.Print();
 ```
 The output should look something like this;  
+
 ![Predefined Vector Sample](https://github.com/MPSQUARK/BAVCL/blob/master/Wiki_Images/predefinedSample.png)
 
 
@@ -31,5 +32,6 @@ Vector vector = Vector.Arange(gpu, -5, 6, 1);
 // Not recommended for vectors larger than 200 numbers
 vector.Print();
 ```  
-The output should look something like this; 
+The output should look something like this;
+
 ![Arange Sample](https://github.com/MPSQUARK/BAVCL/blob/master/Wiki_Images/arangeSample.png)
