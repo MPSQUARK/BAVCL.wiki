@@ -34,4 +34,4 @@ vector.Print();
 ```  
 The output should look something like this;
 
-![Arange Sample]()
+![Arange Sample](https://github.com/MPSQUARK/BAVCL/blob/master/Wiki_Images/ArangeSample.png)
