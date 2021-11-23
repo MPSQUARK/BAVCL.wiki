@@ -14,7 +14,7 @@ Vector deafultVector = new Vector(gpu, new float[9] { 1f, 1f, 2f, 3f, 5f, 8f, 13
 vector.Print();
 ```
 The output should look like this;  
-![](https://github.com/MPSQUARK/DataScience/blob/LRU_Test_Branch/Wiki_Images/sample01.png) 
+![Predefined Vector Sample](https://github.com/MPSQUARK/BAVCL/blob/master/Wiki_Images/predefinedSample.png)
 
 
 # Generating an Arange
@@ -32,4 +32,4 @@ Vector vector = Vector.Arange(gpu, -5, 6, 1);
 vector.Print();
 ```  
 The output should look like this;  
-![](https://github.com/MPSQUARK/DataScience/blob/LRU_Test_Branch/Wiki_Images/sample01.png)  
+![Arange Sample](https://github.com/MPSQUARK/BAVCL/blob/master/Wiki_Images/arangeSample.png)
