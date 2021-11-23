@@ -24,6 +24,8 @@ The output should look something like this;
 
 In this sample code, we will generate a vector of a series of numbers of equal increments between a lower and upper bound.  
 ```
+using BAVCL;
+
 // Generates an instance of a GPU device on which calculations will be performed 
 GPU gpu = new GPU();
 
