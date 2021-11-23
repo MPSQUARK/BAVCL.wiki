@@ -1,4 +1,5 @@
-Generating an Arange
+# Generating an Arange
+
 In this sample code, we will generate a vector of a series of numbers of equal increments between a lower and upper bound.  
 ```
 // Generates an instance of a GPU device on which calculations will be performed 
