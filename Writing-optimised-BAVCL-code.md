@@ -47,14 +47,12 @@ float[] updatedValues = new float[8] {1f,1f,2f,3f,5f,8f,13f,21f};
    UpdateCache will take care of syncing the CPU 
    and Updating the GPU
 */
-vector.UpdateCache(updatedValues)        // REFER to *C1 below
+vector.UpdateCache(updatedValues)
 
 ```
 
 Notes:
 A1: 
-
-C1: DO NOT USE `.Cache()` to update the data in a vector. It is intended for the initial Caching of a vector NOT updating data. ***This CAN and WILL cause a memory leak!*** If you ***really*** have to use `.Cache()` Please use `gpu.DeCache(vector.ID)` before calling `.Cache()`
 
 
 2) You have a vector that IS NOT cached on the GPU.
