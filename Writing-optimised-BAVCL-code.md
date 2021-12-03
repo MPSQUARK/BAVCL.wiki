@@ -54,7 +54,7 @@ vector.UpdateCache(updatedValues)        // REFER to *C1 below
 Notes:
 A1: 
 
-C1: DO NOT USE `.Cache()` to update the data in a vector. ***This CAN and WILL cause a memory leak!***
+C1: DO NOT USE `.Cache()` to update the data in a vector. It is intended for the initial Caching of a vector NOT updating data. ***This CAN and WILL cause a memory leak!*** If you ***really*** have to use `.Cache()` Please use `gpu.DeCache(vector.ID)` before calling `.Cache()`
 
 
 2) You have a vector that IS NOT cached on the GPU.
