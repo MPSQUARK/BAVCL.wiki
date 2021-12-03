@@ -5,7 +5,7 @@ Let's suppose you have instantiated a `new Vector` with some values and you want
 
 1) You have a Vector that IS cached on the GPU. In which case it is highly advised to update the vector using:
 
-```
+```C#
 using BAVCL;
 
 GPU gpu = new GPU();
