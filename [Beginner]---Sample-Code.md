@@ -2,7 +2,7 @@
 
 In this sample code, we will simply construct a vector using hardcoded values. 
 This can be useful for creating a default Vector.
-```
+```C#
 using BAVCL;
 
 // Generates an instance of a GPU device on which calculations will be performed 
@@ -23,7 +23,7 @@ The output should look something like this;
 # Generating an Arange
 
 In this sample code, we will generate a vector of a series of numbers of equal increments between a lower and upper bound.  
-```
+```C#
 using BAVCL;
 
 // Generates an instance of a GPU device on which calculations will be performed 
