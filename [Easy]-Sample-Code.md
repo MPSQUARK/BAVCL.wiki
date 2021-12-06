@@ -1,7 +1,7 @@
 # Generating a 2D Vector
 
 In this sample code, we will construct a 2D vector using hardcoded values. 
-```
+```C#
 using BAVCL;
 
 GPU gpu = new GPU();
