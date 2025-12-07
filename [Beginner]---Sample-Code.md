@@ -4,9 +4,10 @@ In this sample code, we will simply construct a vector using hardcoded values.
 This can be useful for creating a default Vector.
 ```C#
 using BAVCL;
+using BAVCL.Services;
 
 // Generates an instance of a GPU device on which calculations will be performed 
-GPU gpu = new GPU();
+GPU gpu = GPUManager.Default;
 
 // To construct a vector with default params, pass in the GPU object and 
 // the T[] where T, in this case, is of type float
@@ -25,9 +26,10 @@ The output should look something like this;
 In this sample code, we will generate a vector of a series of numbers of equal increments between a lower and upper bound.  
 ```C#
 using BAVCL;
+using BAVCL.Services;
 
 // Generates an instance of a GPU device on which calculations will be performed 
-GPU gpu = new GPU();
+GPU gpu = GPUManager.Default;
 
 // Vector containing our series of numbers from -5 to 6 (up to but excluding 6) with +1 increments
 Vector vector = Vector.Arange(gpu, -5, 6, 1);
