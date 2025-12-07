@@ -45,8 +45,7 @@ vector.UpdateCache();
 float[] updatedValues = new float[8] {1f,1f,2f,3f,5f,8f,13f,21f};
 
 /* 
-   UpdateCache will take care of syncing the CPU 
-   and Updating the GPU
+   UpdateCache will update the data stored on the GPU
 */
 vector.UpdateCache(updatedValues)
 
