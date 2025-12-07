@@ -7,8 +7,9 @@ Let's suppose you have instantiated a `new Vector` with some values and you want
 
 ```C#
 using BAVCL;
+using BAVCL.Services;
 
-GPU gpu = new GPU();
+GPU gpu = GPUManager.Default;
 
 /* 
    Let's suppose this vector comes from somewhere in your codebase, 
